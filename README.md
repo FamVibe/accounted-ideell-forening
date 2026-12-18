@@ -26,7 +26,8 @@ Inget bokförs förrän kassören har godkänt det.
 - **Färdig kontering** för medlemsavgifter, aktivitetsstöd, fika och loppis, lotterier,
   sponsring, gåvor, utlägg och lagkassor.
 - **Arvoden:** gränsen på 1 000 kronor och den särskilda gränsen för idrottsutövare (29 600
-  kronor 2026).
+  kronor 2026). Under den slipper föreningen skatteavdrag och arbetsgivaravgifter, men
+  ersättningen är skattepliktig för idrottsutövaren, och den gäller inte kansli eller styrelse.
 - **Årets slut:** förenklat årsbokslut enligt BFNAR 2010:1, Inkomstdeklaration 3 och en
   varning för att bidragen ska stå i fält 6.3.
 - **Vet när den ska stanna:** listar de lägen där styrelsen eller revisorn behöver titta, i

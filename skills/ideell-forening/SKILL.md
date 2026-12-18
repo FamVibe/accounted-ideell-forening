@@ -211,12 +211,28 @@ så att varje lag kan se sitt saldo.
 - Under 1 000 kronor per person och år betalas inga arbetsgivaravgifter. Från 100 kronor ska
   ersättningen ändå redovisas, i en kontrolluppgift eller i arbetsgivardeklarationen, inte i
   båda.
-- **Idrottsföreningar:** ersättning till en idrottsutövare (idrottare, tränare, instruktör,
-  lagledare, domare, materialförvaltare eller tävlingsfunktionär) är fri från
-  arbetsgivaravgifter och skatteavdrag så länge den är under ett halvt prisbasbelopp per
-  person och år. För 2026 är gränsen 29 600 kronor. Når ersättningen gränsen ska skatt och
-  avgifter betalas på hela beloppet. Det gäller bara en allmännyttig förening som främjar
-  idrott.
+- **Idrottsföreningar:** ersättning till en idrottsutövare är fri från arbetsgivaravgifter och
+  skatteavdrag så länge den är under ett halvt prisbasbelopp per person och år (2 kap. 19 §
+  socialavgiftslagen). För 2026 är gränsen 29 600 kronor. Når ersättningen gränsen ska skatt
+  och avgifter betalas på hela beloppet.
+  - **Inte skattefri:** ersättningen är skattepliktig för idrottsutövaren, som tar upp den i
+    sin egen inkomstdeklaration. Den är inte pensionsgrundande. Säg aldrig att den är
+    skattefri, bara att föreningen slipper dra skatt och betala avgifter.
+  - **Bara idrottsutövare:** idrottare, tränare, instruktör, lagledare, domare eller linjeman,
+    materialförvaltare och tävlingsfunktionär. Inte kanslipersonal, vaktmästare,
+    ordningsvakter, kökspersonal, styrelseledamöter eller försäljningspersonal: de får vanlig
+    lön med skatt och arbetsgivaravgifter. Det går inte att göra en anställd till
+    idrottsutövare för att slippa skatt och avgifter. Har en person båda rollerna, till
+    exempel tränare och kanslist, redovisas kansliarbetet som vanlig lön.
+  - **Bara idrottsföreningar:** föreningen ska vara allmännyttig, bedriva idrott och uppmuntra
+    till regelbunden fysisk aktivitet. Schack-, bridge- och e-sportföreningar uppfyller inte
+    kraven.
+  - **Redovisas ändå:** antingen i arbetsgivardeklarationen, med beloppet i fält 131 (kontant
+    ersättning) och fält 001 (avdragen skatt) som noll, eller på kontrolluppgift KU10 i fält
+    031 (ersättningar som inte är underlag för sociala avgifter). Ett av sätten, inte båda.
+  - **Kostnadsersättningar** för resor i tjänsten räknas inte in i gränsen, om de inte
+    överstiger schablonbeloppen eller den faktiska kostnaden. Ersättning för resor mellan
+    bostaden och träning eller match är däremot skattepliktig ersättning och räknas in.
 
 Kostnadsersättningar mot kvitto, till exempel för material, är inte lön. För lön och
 arbetsgivardeklaration i övrigt, se `swedish-payroll`.
